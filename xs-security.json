@@ -1,0 +1,39 @@
+{
+  "xsappname": "salescap",
+  "tenant-mode": "dedicated",
+
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.admin",
+      "description": "Generated"
+    }
+  ],
+
+  "attributes": [],
+
+  "role-templates": [
+    {
+      "name": "admin",
+      "description": "Generated",
+      "scope-references": [
+        "$XSAPPNAME.admin"
+      ]
+    }
+  ],
+
+  "oauth2-configuration": {
+    "token-validity": 3600,
+    "credential-types": [
+      "binding-secret",
+      "x509"
+    ],
+    "redirect-uris": [
+      "https://*.applicationstudio.cloud.sap/**",
+      "http://localhost:4004/**",
+      "https://*.hana.ondemand.com/**",
+      "https://*.cfapps.us10-001.hana.ondemand.com/**"
+    ]
+  },
+
+  "authorities-inheritance": false
+}

@@ -1,0 +1,22 @@
+{
+  "controller/View1.controller.js.map": 1775101260569,
+  "controller/View1.controller.js": 1775098003535,
+  "model/models.js": 1775097916438,
+  "controller/App.controller.js": 1775097916438,
+  "manifest.json": 1775097939626,
+  "Component.js": 1775097916434,
+  "Component-dbg.js": 1775097916434,
+  "Component.js.map": 1775101260570,
+  "model/models-dbg.js": 1775097916438,
+  "model/models.js.map": 1775101260568,
+  "controller/App-dbg.controller.js": 1775097916438,
+  "controller/App.controller.js.map": 1775101260565,
+  "controller/View1-dbg.controller.js": 1775098003535,
+  "i18n/i18n.properties": 1775097939630,
+  "Component-preload.js": 1775101260642,
+  "Component-preload.js.map": 1775101260642,
+  "view/View1.view.xml": 1775098038343,
+  "view/App.view.xml": 1775097916442,
+  "css/style.css": 1775097916442,
+  "index.html": 1775097916434
+}

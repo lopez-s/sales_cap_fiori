@@ -1,0 +1,1 @@
+{"version":3,"file":"View1.controller.js","names":["sap","ui","define","Controller","extend","onInit","console","log","onPressAlert","alert"],"sources":["View1-dbg.controller.js"],"mappings":"AAAAA,IAAIC,GAAGC,OAAO,CACV,8BACAC,IACA,aAEA,OAAOA,EAAWC,OAAO,4BAA6B,CAClD,MAAAC,GACIC,QAAQC,IAAI,+BAChB,EAEAC,aAAc,WACVC,MAAM,qBACV","ignoreList":[]}
